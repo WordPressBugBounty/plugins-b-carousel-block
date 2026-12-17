@@ -17,6 +17,9 @@ if ( ! class_exists( 'BPluginsFSLite' ) ) {
 
 	class BPluginsFSLite {
 
+		/** SDK release. Also names the script handles, so different copies never share one. */
+		const VERSION = '2.3.2';
+
 		protected object  $config;
 		public    string  $prefix = '';
 		protected string  $plugin_file;
@@ -35,6 +38,20 @@ if ( ! class_exists( 'BPluginsFSLite' ) ) {
 			if ( is_admin() ) {
 				new FreemiusLiteAdmin( $this->config, $this->plugin_file );
 			}
+
+			// If the plugin was deactivated while the full Freemius SDK was loaded (for example by its Pro
+			// plugin), Freemius registered its own uninstall callback for it. Deleting the plugin later with
+			// only this SDK loaded would then end in a fatal error, so drop that callback first.
+			add_action( 'uninstall_' . plugin_basename( $this->plugin_file ), [ $this, 'drop_full_sdk_uninstall_hook' ], 9 );
+		}
+
+		/**
+		 * Removes the full Freemius SDK's uninstall callback when that SDK is not loaded.
+		 */
+		public function drop_full_sdk_uninstall_hook(): void {
+			if ( ! class_exists( 'Freemius' ) ) {
+				remove_action( current_action(), [ 'Freemius', '_uninstall_plugin_hook' ] );
+			}
 		}
 
 		public function is_premium(): bool {
@@ -50,15 +67,15 @@ if ( ! class_exists( 'BPluginsFSLite' ) ) {
 			deactivate_plugins( plugin_basename( $this->plugin_file ) );
 		}
 
-		public function set_basename( bool $is_premium, string $file ): void {
-			if ( ! function_exists( 'is_plugin_active' ) ) {
-				require_once ABSPATH . 'wp-admin/includes/plugin.php';
-			}
-			$b = basename( $file );
-			$s = $this->config->slug ?? '';
-			if ( is_plugin_active( "$s/$b" ) )     { deactivate_plugins( "$s/$b" ); }
-			if ( is_plugin_active( "$s-pro/$b" ) ) { deactivate_plugins( "$s-pro/$b" ); }
-		}
+		/**
+		 * Kept for API compatibility with the full Freemius SDK. It does nothing: the SDK never
+		 * deactivates plugins. A free plugin should stay idle while its Pro version is active.
+		 *
+		 * @param bool   $is_premium Unused.
+		 * @param string $file       Unused.
+		 */
+		public function set_basename( bool $is_premium, string $file ): void {} // phpcs:ignore Generic.CodeAnalysis.UnusedFunctionParameter
+
 	}
 }
 

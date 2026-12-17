@@ -2,25 +2,55 @@
 /**
  * Plugin Name: Carousel Block
  * Description: Create stunning responsive carousels effortlessly.
- * Version: 1.2.3
+ * Version: 1.3.0
  * Author: bPlugins
  * Author URI: https://bplugins.com
- * Plugin URI: https://bplugins.com/products/b-carousel-block
- * License: GPLv3
+ * Plugin URI: https://bplugins.com/products/b-carousel-block/
+ * License: GPLv3 or later
  * License URI: https://www.gnu.org/licenses/gpl-3.0.txt
  * Text Domain: b-carousel-block
  * Requires at least: 6.5
- * Tested up to: 7.1
  * Requires PHP: 7.4
  */
 
 // ABS PATH
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
-if ( function_exists( 'bicb_fs' ) ) {
-	bicb_fs()->set_basename( true, __FILE__ );
+/*
+ * Carousel Block Pro contains everything this plugin does. While Pro is active this plugin stays
+ * idle, so the block and its settings are never loaded twice. It never deactivates Pro, or itself:
+ * the administrator decides which plugin to keep. Pro usually loads first and defines bicb_fs();
+ * the active-plugins check covers the cases where this plugin loads first (for example when it is
+ * network-activated). The check is a function without a name, so a second copy can never clash.
+ */
+$bicb_pro_is_active = static function () {
+	$plugins = wp_get_active_and_valid_plugins();
+	if ( is_multisite() ) {
+		$plugins = array_merge( $plugins, wp_get_active_network_plugins() );
+	}
+
+	foreach ( $plugins as $plugin ) {
+		if ( 0 === strpos( plugin_basename( $plugin ), 'b-carousel-block-pro/' ) ) {
+			return true;
+		}
+	}
+
+	return false;
+};
+
+if ( function_exists( 'bicb_fs' ) || $bicb_pro_is_active() ) {
+	add_action( 'admin_notices', static function () {
+		global $pagenow;
+		if ( 'plugins.php' !== $pagenow || ! current_user_can( 'activate_plugins' ) ) {
+			return;
+		}
+		printf(
+			'<div class="notice notice-info"><p>%s</p></div>',
+			esc_html__( 'Carousel Block Pro is active, so the free Carousel Block plugin is paused. Pro includes everything it does, so you can deactivate the free plugin.', 'b-carousel-block' )
+		);
+	} );
 }else{
-	define( 'BICB_VERSION', ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '1.2.3' );
+	define( 'BICB_VERSION', '1.3.0' );
 	define( 'BICB_DIR_URL', plugin_dir_url( __FILE__ ) );
 	define( 'BICB_DIR_PATH', plugin_dir_path( __FILE__ ) );
 
@@ -28,6 +58,11 @@ if ( function_exists( 'bicb_fs' ) ) {
 	require_once BICB_DIR_PATH . 'includes/admin/SubMenu.php';
 
 	require_once BICB_DIR_PATH . 'includes/Patterns.php';
+	require_once BICB_DIR_PATH . 'includes/RenderApi.php';
+	require_once BICB_DIR_PATH . 'includes/Animation.php';
+	require_once BICB_DIR_PATH . 'includes/Layers.php';
+	require_once BICB_DIR_PATH . 'includes/Templates/Templates.php';
+	require_once BICB_DIR_PATH . 'includes/Options.php';
 
 	if( !class_exists( 'BICBPlugin' ) ){
 		/**
@@ -87,8 +122,7 @@ if ( function_exists( 'bicb_fs' ) ) {
 					$nonce = isset( $_GET['nonce'] ) ? sanitize_text_field( wp_unslash( $_GET['nonce'] ) ) : '';
 
 					if ( wp_verify_nonce( $nonce, 'bicbCreatePage' ) ) {
-						// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Content is secured by nonce verification and unslashed to preserve Gutenberg block markup.
-						return wp_unslash( $_GET['content'] );
+						return wp_kses_post( wp_unslash( $_GET['content'] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
 					}
 				}
 				return $content;
@@ -107,7 +141,7 @@ if ( function_exists( 'bicb_fs' ) ) {
 				if( plugin_basename( __FILE__ ) === $file ) {
 					$helpDemosLink = admin_url( 'tools.php?page=carousel-block#/welcome' );
 
-					$links['help-and-demos'] = sprintf( '<a href="%s" style="%s">%s</a>', $helpDemosLink, 'color:#FF7A00;font-weight:bold', __( 'Help & Demos', 'b-carousel-block' ) );
+					$links['help-and-demos'] = sprintf( '<a href="%s" style="%s">%s</a>', esc_url( $helpDemosLink ), 'color:#FF7A00;font-weight:bold', esc_html__( 'Help & Demos', 'b-carousel-block' ) );
 				}
 	
 				return $links;
@@ -122,6 +156,21 @@ if ( function_exists( 'bicb_fs' ) ) {
 			 */
 			public function onInit(){
 				register_block_type( __DIR__ . '/build' );
+
+				// Core registers block.json scripts without a path, so local JSONs need this explicitly
+				wp_set_script_translations( 'bicb-carousel-editor-script', 'b-carousel-block', BICB_DIR_PATH . 'languages' );
+				wp_set_script_translations( 'bicb-carousel-view-script', 'b-carousel-block', BICB_DIR_PATH . 'languages' );
+
+				// The plugin's URL (for the bundled demo images) and whether a font chosen in the caption Typography
+				// may load from Google Fonts: off until an administrator turns on "Load Google Fonts" (Settings page).
+				// `var`, so a page that loads both scripts doesn't declare them twice.
+				$data = sprintf(
+					'var bicbpluginurl = %s; var bicbgooglefonts = %s;',
+					wp_json_encode( BICB_DIR_URL ),
+					wp_json_encode( \BICB\Options::googleFonts() )
+				);
+				wp_add_inline_script( 'bicb-carousel-editor-script', $data, 'before' );
+				wp_add_inline_script( 'bicb-carousel-view-script', $data, 'before' );
 			}
 
 			/**
@@ -133,7 +182,8 @@ if ( function_exists( 'bicb_fs' ) ) {
 			 * @return void
 			 */
 			public function adminEnqueueScripts( $hook ) {
-				if( strpos( $hook, 'carousel-block' ) ){
+				// Only the plugin's own page (?page=carousel-block). The prefix of its hook name depends on the parent menu and the site language
+				if( '_page_carousel-block' === substr( $hook, -20 ) ){
 					wp_enqueue_style( 'bicb-admin-dashboard', BICB_DIR_URL . 'build/admin/dashboard.css', [], BICB_VERSION );
 
 					$asset_file = include BICB_DIR_PATH . 'build/admin/dashboard.asset.php';
@@ -150,7 +200,43 @@ if ( function_exists( 'bicb_fs' ) ) {
 			 * @return void
 			 */
 			public function enqueueBlockEditorAssets(){
-				wp_add_inline_script( 'bicb-carousel-editor-script', 'const bicbpricingurl = "'. admin_url( 'tools.php?page=carousel-block#/pricing' ) .'";', 'before' );
+				// Where an administrator can turn Google Fonts on, shown by the Typography control while they are off
+				$fonts_url = ! \BICB\Options::googleFonts() && current_user_can( 'manage_options' ) ? admin_url( 'tools.php?page=carousel-block#/settings' ) : '';
+				wp_add_inline_script( 'bicb-carousel-editor-script', 'var bicbgooglefontsurl = ' . wp_json_encode( $fonts_url ) . ';', 'before' );
+
+				wp_add_inline_script( 'bicb-carousel-editor-script', 'const bicbpricingurl = ' . wp_json_encode( admin_url( 'tools.php?page=carousel-block#/pricing' ) ) . ';', 'before' );
+
+				wp_enqueue_script( 'bicb-template-library-script', BICB_DIR_URL . 'build/template-library.js', [ 'wp-api', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-data', 'wp-dom-ready', 'wp-i18n', 'wp-util', 'react', 'react-dom' ], BICB_VERSION, false );
+				wp_set_script_translations( 'bicb-template-library-script', 'b-carousel-block', BICB_DIR_PATH . 'languages' );
+
+				wp_enqueue_style( 'bicb-template-library-style', BICB_DIR_URL . 'build/template-library.css', [], BICB_VERSION );
+
+				wp_add_inline_script(
+					'bicb-template-library-script',
+					sprintf(
+						'const bicbtemplatenonce = %s; const bicbtemplateconsent = %s;',
+						wp_json_encode( wp_create_nonce( 'bicb_template' ) ),
+						wp_json_encode(
+							[
+								// The library contacts the template server only after an administrator connects it.
+								'granted'	=> \BICB\Templates\Templates::has_consent(),
+								'canGrant'	=> current_user_can( 'manage_options' ),
+							]
+						)
+					),
+					'before'
+				);
+			}
+
+			/**
+			 * New page with the Carousel block already inserted, for the dashboard's Start Now button.
+			 *
+			 * @since 1.3.0
+			 *
+			 * @return string
+			 */
+			public static function startUrl() {
+				return admin_url( 'post-new.php?post_type=page&title=' . rawurlencode( 'Carousel Block' ) . '&content=' . rawurlencode( '<!-- wp:bicb/carousel /-->' ) . '&nonce=' . wp_create_nonce( 'bicbCreatePage' ) );
 			}
 
 			/**
@@ -166,8 +252,11 @@ if ( function_exists( 'bicb_fs' ) ) {
 					data-info='<?php echo esc_attr( wp_json_encode( [
 						'version' => BICB_VERSION,
 						'adminUrl' => admin_url(),
-						'nonce' => wp_create_nonce( 'bicbCreatePage' ),
-						'licenseActiveNonce' => wp_create_nonce( 'bPlLicenseActivation' )
+						'startUrl' => self::startUrl(),
+						'deleteDataOnUninstall' => \BICB\Options::deleteDataOnUninstall(),
+						'uninstallNonce' => wp_create_nonce( 'bicbSaveUninstallOption' ),
+						'googleFonts' => \BICB\Options::googleFonts(),
+						'googleFontsNonce' => wp_create_nonce( 'bicbSaveGoogleFonts' )
 					] ) ); ?>'
 				></div>
 			<?php }

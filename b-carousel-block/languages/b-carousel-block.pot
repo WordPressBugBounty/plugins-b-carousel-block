@@ -1,0 +1,3142 @@
+# Copyright (C) 2026 bPlugins
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Carousel Block 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/b-carousel-block\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-17T06:54:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: b-carousel-block\n"
+
+#: build/index.js:1
+msgid "29 more effects (clip and curtain reveals, slices, text effects, count up and scramble), custom values, Ken Burns options, loop animations, out animations and out mode, easing, word, character, line and mark split, stagger and waiting for the out animation are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Animation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Effect"
+msgstr ""
+
+#: build/index.js:1
+msgid "Plays each time the slide becomes active."
+msgstr ""
+
+#: build/index.js:1
+msgid "Duration (ms):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Delay (ms):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Preview"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Fade"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Fade Up"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Fade Down"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Slide From Left"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Slide From Right"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Zoom In"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "None"
+msgstr ""
+
+#: build/index.js:1
+msgid "Add content to this item from the Carousel Items panel."
+msgstr ""
+
+#: build/index.js:1
+msgid "Select Source"
+msgstr ""
+
+#: build/index.js:1
+msgid "Select Layout"
+msgstr ""
+
+#: build/index.js:1
+msgid "The Masonry layout is available in <a>Carousel Block Pro</a>."
+msgstr ""
+
+#: build/index.js:1
+msgid "Previous Label"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Previous slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "Next Label"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Next slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "What screen readers announce for the arrows."
+msgstr ""
+
+#: build/index.js:1
+msgid "The text arrow style (showing the labels) and custom arrow positions (with per-device offsets) are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Pagination"
+msgstr ""
+
+#: build/index.js:1
+msgid "Show Pagination"
+msgstr ""
+
+#: build/index.js:1
+msgid "Type"
+msgstr ""
+
+#: build/index.js:1
+msgid "Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Align:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Place inside the slider"
+msgstr ""
+
+#: build/index.js:1
+msgid "Direction:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Type on Mobile"
+msgstr ""
+
+#: build/index.js:1
+msgid "e.g. pills on larger screens, a fraction on phones."
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Pagination Clickable"
+msgstr ""
+
+#: build/index.js:1
+msgid "Show On Desktop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Show On Tablet"
+msgstr ""
+
+#: build/index.js:1
+msgid "Show On Mobile"
+msgstr ""
+
+#: build/index.js:1
+msgid "Numbers, tabs and thumbnail pagination (vertical too, and as the mobile type), tab styles and subtitles, counter roll, active scale, thumbnail cards, slide accent colours, navigation and custom positions (with per-device offsets), dynamic bullets, autoplay progress and a second pagination (e.g. a \"02 / 06\" counter beside the bullets) are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Image"
+msgstr ""
+
+#: build/index.js:1
+msgid "Width"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Caption"
+msgstr ""
+
+#: build/index.js:1
+msgid "Display"
+msgstr ""
+
+#: build/index.js:1
+msgid "The caption shows on the image. Change the overlay color from Style -> Caption panel."
+msgstr ""
+
+#: build/index.js:1
+msgid "Text Align:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hover display, the below-image position and vertical align are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Slide Link"
+msgstr ""
+
+#: build/index.js:1
+msgid "Open link in new tab?"
+msgstr ""
+
+#: build/index.js:1
+msgid "The link is on the image. Set it from each item's Click Action."
+msgstr ""
+
+#: build/index.js:1
+msgid "A link on the caption is available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Same as desktop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Source"
+msgstr ""
+
+#: build/index.js:1
+msgid "Source:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Carousel Items"
+msgstr ""
+
+#: build/index.js:1
+#: includes/Patterns.php:36
+msgid "Carousel"
+msgstr ""
+
+#: build/index.js:1
+msgid "Layout"
+msgstr ""
+
+#: build/index.js:1
+msgid "Width:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Height:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Columns:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Column Gap:"
+msgstr ""
+
+#: build/index.js:1
+msgid "The Masonry layout is available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Navigation"
+msgstr ""
+
+#: build/index.js:1
+msgid "Show Navigation"
+msgstr ""
+
+#: build/index.js:1
+msgid "Style:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Gap Between Arrows:"
+msgstr ""
+
+#: build/index.js:1
+msgid "The lightbox click action, a thumbnail for thumbnail pagination, an accent colour for the pagination and stage tint, and more animation effects and options are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Content:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Edit Content"
+msgstr ""
+
+#: build/index.js:1
+msgid "Add Content"
+msgstr ""
+
+#: build/index.js:1
+msgid "Background:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Padding:"
+msgstr ""
+
+#: build/index.js:1
+msgid "A slide title and thumbnail for tabs, numbers and thumbnail pagination, and an accent colour for the pagination and stage tint are available in Carousel Block Pro."
+msgstr ""
+
+#. %d: Carousel item number.
+#: build/index.js:1
+#, js-format
+msgid "Carousel %d Content"
+msgstr ""
+
+#: build/index.js:1
+msgid "Image File:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enter Image URL"
+msgstr ""
+
+#: build/index.js:1
+msgid "Caption:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Click Action"
+msgstr ""
+
+#: build/index.js:1
+msgid "Link:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Border:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Radius:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Offsets:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Auto"
+msgstr ""
+
+#: build/index.js:1
+msgid "Leave every side empty to use the larger screen's offsets."
+msgstr ""
+
+#: build/index.js:1
+msgid "Basic"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Loop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Total number of slides must be more then column count"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Touch Move"
+msgstr ""
+
+#: build/index.js:1
+msgid "Speed (s):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Smaller speed will be slide faster"
+msgstr ""
+
+#: build/index.js:1
+msgid "Vertical direction, free mode (with sticky snapping) and sliding with the mouse wheel are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Autoplay"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Autoplay"
+msgstr ""
+
+#: build/index.js:1
+msgid "Autoplay Delay (s):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Smaller delay will be autoplay faster"
+msgstr ""
+
+#: build/index.js:1
+msgid "Disable on Interaction"
+msgstr ""
+
+#: build/index.js:1
+msgid "Pause on Mouse Enter"
+msgstr ""
+
+#: build/index.js:1
+msgid "If 'Disable on Interaction' is also enabled, it will stop autoplay instead of pause"
+msgstr ""
+
+#: build/index.js:1
+msgid "Reverse direction and stopping on the last slide are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Effects"
+msgstr ""
+
+#: build/index.js:1
+msgid "Effect:"
+msgstr ""
+
+#: build/index.js:1
+msgid "This effect always shows one slide at a time, whatever the Columns."
+msgstr ""
+
+#: build/index.js:1
+msgid "To work the creative effect properly, set single column per view."
+msgstr ""
+
+#: build/index.js:1
+msgid "Some settings may change when effect will be changed."
+msgstr ""
+
+#: build/index.js:1
+msgid "Cube, coverflow, flip and cards effects, creative presets (zoom through, cover, push, stack, expand, shrink and grow, custom), holding the previous slide for the fade effect, and transitions (parallax blocks and a stage tint from each item's accent colour) are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Keyboard"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Slide on Arrow Keys"
+msgstr ""
+
+#: build/index.js:1
+msgid "Only When in View"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left and right (or up and down when vertical) arrow keys move the slides on the frontend. Keep \"Only When in View\" on when the page has several carousels."
+msgstr ""
+
+#: build/index.js:1
+msgid "<a>Carousel Block Pro</a> adds the Masonry layout, a lightbox, cube, coverflow, flip and cards effects, more element animations, numbers, tabs and thumbnail pagination, a second pagination, an overlay layer, free positioning and parallax for layers, free mode and mouse wheel control."
+msgstr ""
+
+#: build/index.js:1
+msgid "Carousel Alignment"
+msgstr ""
+
+#: build/index.js:1
+msgid "Carousel in left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Carousel in center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Carousel in right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Button Size:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Icon Size:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Colors:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hover Colors:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Border Width:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Next Arrow Colors:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Next Arrow Hover Colors:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Leave the Next Arrow colors empty to match the Previous arrow."
+msgstr ""
+
+#: build/index.js:1
+msgid "Size:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Active Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Active scale, tab and number colours, thumbnail cards (sizes per device) and the second pagination style are available in Carousel Block Pro."
+msgstr ""
+
+#: build/index.js:1
+msgid "Overlay:"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Prev"
+msgstr ""
+
+#: build/index.js:1
+#: build/view.js:1
+msgid "Next"
+msgstr ""
+
+#. %d: Slide number.
+#: build/index.js:1
+#: build/view.js:1
+#, js-format
+msgid "Go to slide %d"
+msgstr ""
+
+#. %d: Slide number.
+#: build/index.js:1
+#: build/view.js:1
+#, js-format
+msgid "Slide %d"
+msgstr ""
+
+#: build/index.js:1
+msgid "Carousel Default"
+msgstr ""
+
+#: build/index.js:1
+msgid "In Effect"
+msgstr ""
+
+#: build/index.js:1
+msgid "Image Animation"
+msgstr ""
+
+#: build/index.js:1
+msgid "Caption Animation"
+msgstr ""
+
+#: build/index.js:1
+msgid "Applies to every item. Change one item's animation from its settings in Carousel Items."
+msgstr ""
+
+#: build/index.js:1
+msgid "Desktop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Tablet"
+msgstr ""
+
+#: build/index.js:1
+msgid "Mobile"
+msgstr ""
+
+#: build/index.js:1
+msgid "Device"
+msgstr ""
+
+#: build/index.js:1
+msgid "Layer"
+msgstr ""
+
+#: build/index.js:1
+msgid "Visibility"
+msgstr ""
+
+#. %s: Device name, e.g. Mobile.
+#: build/index.js:1
+#, js-format
+msgid "Hide on %s"
+msgstr ""
+
+#: build/index.js:1
+msgid "Faded in the canvas while this device is picked."
+msgstr ""
+
+#: build/index.js:1
+msgid "Desktop is wider than 1024px, tablet 641–1024px, mobile 640px and below."
+msgstr ""
+
+#. %s: Device names, e.g. Tablet, Mobile.
+#: build/index.js:1
+#, js-format
+msgid "Hidden on: %s"
+msgstr ""
+
+#: build/index.js:1
+msgid "Clicking the block moves the carousel."
+msgstr ""
+
+#: build/index.js:1
+msgid "Decorative"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hides the block from screen readers."
+msgstr ""
+
+#: build/index.js:1
+msgid "Slide Number"
+msgstr ""
+
+#: build/index.js:1
+msgid "Reset Layer"
+msgstr ""
+
+#: build/index.js:1
+msgid "Free positioning with per-device offsets (auto and calc() too), width, z-index, overflow, overlapping the next slides, move, rotate, blend mode, mouse parallax and slide parallax are available in Carousel Block Pro. A decorative block (no text) placed absolutely with Pro stays hidden here; text blocks stay in the flow."
+msgstr ""
+
+#: build/index.js:1
+msgid "Next Slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "Previous Slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "Go to Slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "Outline"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "See what Carousel Block Pro adds to the free plugin."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Want the Pro features?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "When this is on, a font chosen in the caption Typography settings of a carousel loads from Google Fonts, in the editor and on your site. The browser of each visitor then requests the font from Google, which receives their IP address. When it is off, nothing is requested from Google and the chosen font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Load Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Google Fonts are ON"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Google Fonts are OFF"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Chosen fonts load from Google"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Nothing is loaded from Google"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Saving…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Pricing"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Feature Comparison"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Settings"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Welcome"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Responsive Image and Content Carousel"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Create stunning carousels effortlessly with the Carousel Block. Showcase your images in an elegant carousel directly within the Gutenberg editor."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "View More Changelogs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "See All Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Default Carousel"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Caption on Hover (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Caption Center (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Caption Below (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Lightbox (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Fade Effect"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Cube Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Creative Effect"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Coverflow Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Flip Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Cards Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Plugin settings, including Load Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "The Template Library connection, favorites and cached template lists"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Buy Now ➜"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Best Value"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Start Now"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Image Carousel"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Content Slider"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Animations"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Templates"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Features"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Add the Carousel Block"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Open the block editor on any post or page. Click the <strong>+</strong> icon in the top-left corner or type <strong>/Carousel</strong> to find and insert the Carousel block."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Open Editor"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Choose a Source and Layout"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Pick <strong>Image</strong> for a photo or logo carousel, or <strong>Custom Blocks/Content</strong> to build each slide from any blocks. Then choose the <strong>Default</strong> layout, or <strong>Masonry</strong> for auto-scrolling rows (Pro)."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Add Your Slides"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Open <strong>Carousel Items</strong> in the sidebar to add images, captions and links, or click <strong>Add Content</strong> to design a slide in its own block editor, with entrance animations for each block."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Configure the Carousel"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Set the <strong>columns</strong>, <strong>height</strong> and <strong>width</strong> per device, then pick the <strong>navigation</strong> and <strong>pagination</strong> style, <strong>autoplay</strong>, <strong>loop</strong> and a transition effect such as <strong>Slide</strong>, <strong>Fade</strong> or <strong>Creative</strong>."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Style & Publish"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Fine-tune colors, borders and captions in the <strong>Style</strong> tab, or start from a ready-made design with the <strong>Template Library</strong> button in the editor toolbar. Publish when ready."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Template Library"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Templates Library"
+msgstr ""
+
+#: build/index.js:1
+msgid "Custom Blocks/Content"
+msgstr ""
+
+#: build/index.js:1
+msgid "Link"
+msgstr ""
+
+#: build/index.js:1
+msgid "Full"
+msgstr ""
+
+#: build/index.js:1
+msgid "Slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "Creative"
+msgstr ""
+
+#: build/index.js:1
+msgid "Normal"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Plain"
+msgstr ""
+
+#: build/index.js:1
+msgid "Circle"
+msgstr ""
+
+#: build/index.js:1
+msgid "Square"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sides Inside"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sides Outside"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center Split"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom Center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bullets"
+msgstr ""
+
+#: build/index.js:1
+msgid "Pills"
+msgstr ""
+
+#: build/index.js:1
+msgid "Default"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fraction"
+msgstr ""
+
+#: build/index.js:1
+msgid "Progress Bar"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom Inside"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom Outside"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Outside"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left Center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Horizontal"
+msgstr ""
+
+#: build/index.js:1
+msgid "Vertical"
+msgstr ""
+
+#: build/index.js:1
+msgid "General"
+msgstr ""
+
+#: build/index.js:1
+msgid "Options"
+msgstr ""
+
+#: build/index.js:1
+msgid "Style"
+msgstr ""
+
+#. 1: Number of demos, 2: Demo category name.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s"
+msgid_plural "<strong>%1$d</strong> demos in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: Number of demos. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> demo matching \"<search />\""
+msgid_plural "<strong>%d</strong> demos matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: Number of demos.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> demo"
+msgid_plural "<strong>%d</strong> demos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Live Demos"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "See the %s in action"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Browse ready-made demos - click any card to open the live demo in a new tab."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Search demos…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Clear search"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#: build/template-library.js:1
+msgid "All"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "No demos found"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Try a different search or category."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Open demo"
+msgstr ""
+
+#. 1: Number of demos, 2: Demo category name. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s matching \"<search />\""
+msgid_plural "<strong>%1$d</strong> demos in %2$s matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Get Pro now →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "See what Pro adds to the free plugin."
+msgstr ""
+
+#. %d: Number of Pro-only features.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> feature is exclusive to Pro."
+msgid_plural "<strong>%d</strong> features are exclusive to Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: Annual savings percentage.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "Save %d%%"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Free forever — all the essentials to get started."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Everything in Free, plus advanced features and priority support."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "forever"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "You Already Have It"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Get Pro →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Filter features…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Clear filter"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Feature"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#: build/template-library.js:1
+msgid "Free"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#: build/template-library.js:1
+msgid "Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "No features match your search."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Pro only"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Included"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Not included"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Monthly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "/mo · billed monthly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Yearly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "/yr · billed yearly"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Lifetime"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "one-time"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Compare"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Upgrade to Pro and get every feature, future updates, and priority support — backed by a 14 days money-back guarantee."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Plugin from bPlugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Toggle navigation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Our Plugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Upgrade Pro"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Lottie Player lets you embed any type of LottieFiles animations into WordPress Gutenberg blocks. Enhances your website with dynamic motion graphics."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "bBlocks enhances the Gutenberg editor with over 60 custom blocks for layout, content, and design, turning it into a powerful WordPress page builder."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "WooCommerce 3D product viewer and 3D model viewer with free AR. Rotate, zoom, place in room. GLB, glTF, OBJ, STL. Block, Elementor, shortcode."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Responsive HTML5 video player for WordPress. Embed MP4, WebM, OGG, YouTube & Vimeo with shortcodes or blocks – customizable, fast, SEO-friendly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Embed PDF files in WordPress with a responsive PDF viewer, flipbook, shortcode and Gutenberg block, plus print, download and view analytics."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Advanced Post Block lets you add dynamic post grids, lists, sliders, and tickers. Filter content by category, tag, author, or custom post type."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Maximize your WordPress site's potential with our versatile HTML5 Audio Player plugin. Seamlessly play .mp3, .wav, .ogg, and more audio files."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Advance Custom HTML lets you write and display HTML, CSS, PHP, and other code snippets on WordPress with live preview and syntax highlighting."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Embed PDF, Word, Excel & PowerPoint in WordPress. PDF viewer, 3D flipbook and document library with Gutenberg block & Elementor widget."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Create responsive image and content carousels in Gutenberg. Captions, autoplay, effects, navigation – build elegant sliders with no code."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Responsive sliders from images, posts, WooCommerce, videos, feeds or blocks — 50+ templates and AI styling. Block editor & shortcode."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Made by bPlugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Discover more plugins from our team"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Each one opens on WordPress's own install screen."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Search plugins…"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Sort by"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Popular"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Top Rated"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "A–Z"
+msgstr ""
+
+#. %d: Number of plugins. <search /> is replaced with the search term.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> plugin matching \"<search />\""
+msgid_plural "<strong>%d</strong> plugins matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: Number of plugins.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> plugin"
+msgid_plural "<strong>%d</strong> plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "No plugins match"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Try a different keyword."
+msgstr ""
+
+#. %s: Plugin rating, e.g. 4.5.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "%s out of 5"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Activate in Plugins"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "View & Install"
+msgstr ""
+
+#. %s: Number of active installations, e.g. 20k.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "%s+ active installs"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Active"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Pick the plan that fits your project"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Same powerful features on every plan — just choose how many sites you need. Upgrade or downgrade any time."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Same on every plan"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Everything you get, on every license"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Every feature is available on every license tier. The only difference is how many sites you can activate the plugin on."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "14 days money back"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Risk-free purchase"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Lifetime updates"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Plugins updates"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "On every plan"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Priority support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Get help when you need it"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Secure checkout"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Powered by Freemius"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Can I upgrade my plan later?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Yes - you can upgrade any time from your account. We prorate the difference automatically."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Will I receive updates if I purchase a lifetime license?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Yes, a lifetime license holds lifetime updates and never expires, ensuring you always have access to the latest features and bug fixes without recurring fees."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "What happens after my license expires?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Do you offer refunds?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Absolutely. Every plan is backed by a 14 days no-questions-asked money-back guarantee."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Unlimited Sites"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Single Site"
+msgstr ""
+
+#. %d: Number of sites.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "For agencies & enterprise"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "For solo creators"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "For freelancers"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Most Popular"
+msgstr ""
+
+#. %s: Price per site.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "≈ $%s per site"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Use on every site you build."
+msgstr ""
+
+#. %s: Monthly equivalent price.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "Billed yearly · $%s/mo"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "One-time payment, pay once forever."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Billed monthly, cancel anytime."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "No plans available right now."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "/mo"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "/yr"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Danger Zone"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Delete plugin data on uninstall"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "When enabled, every piece of %s data is wiped from your database the moment the plugin is uninstalled."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "What will be permanently deleted:"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "This action cannot be undone. Deactivating the plugin alone is non-destructive — your data is only deleted when you also click \"Delete\" on the plugins screen."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Toggle data deletion on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Deletion is ON"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Deletion is OFF"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Data will be removed on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Dismiss"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Enable data deletion on uninstall?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#: build/template-library.js:1
+msgid "Close"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Switching this on means that the next time this plugin is uninstalled, all data, configurations, and settings will be permanently removed from your database."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "There is no recovery once data is deleted. Make sure you have a recent backup."
+msgstr ""
+
+#. Keep <code>DELETE</code> untranslated, the user has to type that exact word.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Type <code>DELETE</code> to confirm"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Cancel"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Enable deletion"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "All plugin posts and custom post types"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Plugin settings and options"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Layout configuration and meta data"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Taxonomy terms and associations"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "All tracking and analytics data"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Manage plugin preferences"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "Control how %s behaves on your site. Destructive options live in their own clearly-marked zone."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Data deletion is enabled"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Your data is protected"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "All plugin data will be permanently removed if the plugin is uninstalled."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Even if you deactivate or uninstall the plugin, your settings and data stay intact."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Watch Tutorial"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Getting Started"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
+msgstr ""
+
+#. %s: Getting started tab label.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "Read the %s Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Read the Full Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Watch Tutorial (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Contact Support"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Join Our Community"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Join Now →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Request a Feature"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Submit Request →"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Leave a Review"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Read Documentation"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "View Demos"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Plugin active"
+msgstr ""
+
+#. %s: Plugin name.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "Welcome to %s"
+msgstr ""
+
+#. %s: Current user's first name.
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+#, js-format
+msgid "Hi <strong>%s</strong>,"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Watch the quick start video (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Watch quick start · 2 min"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Free Plan"
+msgstr ""
+
+#: build/index.js:1
+#: build/admin/dashboard.js:2
+msgid "Upgrade to Pro"
+msgstr ""
+
+#. %s: Background control name, e.g. Background.
+#: build/index.js:1
+msgid "%s Video"
+msgstr ""
+
+#: build/index.js:1
+msgid "Upload Video"
+msgstr ""
+
+#: build/index.js:1
+msgid "Inline Upload"
+msgstr ""
+
+#: build/index.js:1
+msgid "Insert your video link.."
+msgstr ""
+
+#: build/index.js:1
+msgid "Loop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Background"
+msgstr ""
+
+#. %s: Background control name, e.g. Background.
+#: build/index.js:1
+msgid "%s Color"
+msgstr ""
+
+#. %s: Background control name, e.g. Background.
+#: build/index.js:1
+msgid "%s Image"
+msgstr ""
+
+#: build/index.js:1
+msgid "Upload Image"
+msgstr ""
+
+#: build/index.js:1
+msgid "X Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Y Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Attachment"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat"
+msgstr ""
+
+#: build/index.js:1
+msgid "Size"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fixed"
+msgstr ""
+
+#: build/index.js:1
+msgid "Scroll"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center Center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Center"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat-X"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat-Y"
+msgstr ""
+
+#: build/index.js:1
+msgid "No-Repeat"
+msgstr ""
+
+#: build/index.js:1
+msgid "Cover"
+msgstr ""
+
+#: build/index.js:1
+msgid "Contain"
+msgstr ""
+
+#: build/index.js:1
+msgid "Custom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Gradient"
+msgstr ""
+
+#: build/index.js:1
+msgid "Video"
+msgstr ""
+
+#. %d: Button number.
+#: build/index.js:1
+msgid "Button %d"
+msgstr ""
+
+#: build/index.js:1
+msgid "Button Group"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Overlay Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Clear"
+msgstr ""
+
+#: build/index.js:1
+msgid "Type:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Attachment:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Initial"
+msgstr ""
+
+#: build/index.js:1
+msgid "Local"
+msgstr ""
+
+#: build/index.js:1
+msgid "No Repeat"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat X"
+msgstr ""
+
+#: build/index.js:1
+msgid "Repeat Y"
+msgstr ""
+
+#: build/index.js:1
+msgid "Solid"
+msgstr ""
+
+#: build/index.js:1
+msgid "Reset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Palette"
+msgstr ""
+
+#: build/index.js:1
+msgid "Global Colors"
+msgstr ""
+
+#: build/index.js:1
+msgid "Customize"
+msgstr ""
+
+#: build/index.js:1
+msgid "Theme Colors"
+msgstr ""
+
+#: build/index.js:1
+msgid "Background Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top-left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top-right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom-right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom-left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sides:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Image:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Upload"
+msgstr ""
+
+#: build/index.js:1
+msgid "Replace"
+msgstr ""
+
+#: build/index.js:1
+msgid "Remove"
+msgstr ""
+
+#: build/index.js:1
+msgid "Alt Text (Alternative Text):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Select Size:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Edit Image:"
+msgstr ""
+
+#: build/index.js:1
+msgid " Image:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow"
+msgstr ""
+
+#: build/index.js:1
+msgid "Horizontal Offset:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Vertical Offset:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blur:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blur cannot be negative value!"
+msgstr ""
+
+#: build/index.js:1
+msgid "Spreed:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow Inset?"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Bottom:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Left Right:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Space:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Vertical, Horizontal"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top, Right, Bottom, Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Gradient Type"
+msgstr ""
+
+#: build/index.js:1
+msgid "Linear"
+msgstr ""
+
+#: build/index.js:1
+msgid "Radial"
+msgstr ""
+
+#: build/index.js:1
+msgid "Radial Type"
+msgstr ""
+
+#: build/index.js:1
+msgid "Ellipse"
+msgstr ""
+
+#: build/index.js:1
+msgid "Add Color"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center X Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Center Y Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Angle"
+msgstr ""
+
+#: build/index.js:1
+msgid "Help"
+msgstr ""
+
+#: build/index.js:1
+msgid "Rate Plugin"
+msgstr ""
+
+#: build/index.js:1
+msgid "Other Plugins"
+msgstr ""
+
+#: build/index.js:1
+msgid "Select Icon:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Search & Select Icon"
+msgstr ""
+
+#: build/index.js:1
+msgid "Color Type:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Icon Color:"
+msgstr ""
+
+#: build/index.js:1
+msgid "All Icons"
+msgstr ""
+
+#: build/index.js:1
+msgid "Icon Library"
+msgstr ""
+
+#: build/index.js:1
+msgid "Filter by name..."
+msgstr ""
+
+#: build/index.js:1
+msgid "Could not load the icons. Please close and reopen the library to try again."
+msgstr ""
+
+#: build/index.js:1
+msgid "Loading icons..."
+msgstr ""
+
+#: build/index.js:1
+msgid "No icons found matching your search."
+msgstr ""
+
+#: build/index.js:1
+msgid "Insert"
+msgstr ""
+
+#: build/index.js:1
+msgid "Duplicate"
+msgstr ""
+
+#: build/index.js:1
+msgid "Item"
+msgstr ""
+
+#. 1: Item label, e.g. Card. 2: Item number.
+#: build/index.js:1
+#, js-format
+msgid "%1$s %2$d:"
+msgstr ""
+
+#. %s: Item label, e.g. Slide.
+#: build/index.js:1
+#, js-format
+msgid "Add New %s"
+msgstr ""
+
+#: build/index.js:1
+msgid "Loading..."
+msgstr ""
+
+#: build/index.js:1
+msgid "Choose"
+msgstr ""
+
+#: build/index.js:1
+msgid "Paste or type a image URL"
+msgstr ""
+
+#. %s: Media type name, e.g. image.
+#: build/index.js:1
+msgid "Upload %s"
+msgstr ""
+
+#. 1: Media type name, e.g. image.
+#: build/index.js:1
+msgid "Upload a %1$s or paste/write %1$s url to get started."
+msgstr ""
+
+#: build/index.js:1
+msgid "Or"
+msgstr ""
+
+#: build/index.js:1
+msgid "URL"
+msgstr ""
+
+#: build/index.js:1
+msgid "Apply"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enter URL"
+msgstr ""
+
+#: build/index.js:1
+msgid "Multiply"
+msgstr ""
+
+#: build/index.js:1
+msgid "Screen"
+msgstr ""
+
+#: build/index.js:1
+msgid "Darken"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lighten"
+msgstr ""
+
+#: build/index.js:1
+msgid "Color Dodge"
+msgstr ""
+
+#: build/index.js:1
+msgid "Luminosity"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable"
+msgstr ""
+
+#: build/index.js:1
+msgid "Overlay"
+msgstr ""
+
+#: build/index.js:1
+msgid "Overlay Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Opacity"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blend Mode"
+msgstr ""
+
+#: build/index.js:1
+msgid "CSS Filter"
+msgstr ""
+
+#: build/index.js:1
+msgid "Filter"
+msgstr ""
+
+#: build/index.js:1
+msgid "Backdrop Filter"
+msgstr ""
+
+#: build/index.js:1
+msgid "Blur"
+msgstr ""
+
+#: build/index.js:1
+msgid "Brightness"
+msgstr ""
+
+#: build/index.js:1
+msgid "Contrast"
+msgstr ""
+
+#: build/index.js:1
+msgid "Saturation"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hue"
+msgstr ""
+
+#: build/index.js:1
+msgid "Z Index"
+msgstr ""
+
+#: build/index.js:1
+msgid "Select an option"
+msgstr ""
+
+#: build/index.js:1
+msgid "Separator"
+msgstr ""
+
+#: build/index.js:1
+msgid "Add New Shadow"
+msgstr ""
+
+#: build/index.js:1
+msgid "Shadow:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sort:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Drag and drop to sort"
+msgstr ""
+
+#: build/index.js:1
+msgid "Google Fonts are off."
+msgstr ""
+
+#: build/index.js:1
+msgid "This font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/index.js:1
+msgid "Turn on Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+msgid "Ask an administrator to turn on Google Fonts."
+msgstr ""
+
+#: build/index.js:1
+msgid "Load Google Font"
+msgstr ""
+
+#: build/index.js:1
+msgid "Weight:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Font Size:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Font Style:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Text Transform:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Text Decoration:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Line Height:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Letter Spacing:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Typography:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Font Family:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Search Font"
+msgstr ""
+
+#: build/index.js:1
+msgid "Capitalize"
+msgstr ""
+
+#: build/index.js:1
+msgid "Uppercase"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lowercase"
+msgstr ""
+
+#: build/index.js:1
+msgid "Underline"
+msgstr ""
+
+#: build/index.js:1
+msgid "Overline"
+msgstr ""
+
+#: build/index.js:1
+msgid "Line Through"
+msgstr ""
+
+#: build/index.js:1
+msgid "Italic"
+msgstr ""
+
+#: build/index.js:1
+msgid "Oblique"
+msgstr ""
+
+#: build/index.js:1
+msgid "Need more block like this? Checkout the bundle ➡ <a>bBlocks</a>"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Plugin name and version"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Template type, category and results page"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Your search keywords"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Templates you import or favorite"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Only with usage tracking"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Thumbnails, loaded in your browser"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "The server sees your IP address, as any website does."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Connect to the Template Library"
+msgstr ""
+
+#. %s: The template server's host name.
+#: build/index.js:1
+#: build/template-library.js:1
+#, js-format
+msgid "Ready-made templates are loaded from %s, a service run by bPlugins. Nothing is sent to it until you connect."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Shared while you browse"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Never shared:"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "your site address or any of your content."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Connect"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "You can disconnect at any time from the bottom of the library's sidebar."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Only an administrator can connect the Template Library."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Terms of service"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Privacy policy"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Filters & Categories"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Load More"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Patterns"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Pages"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Favorites"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Search templates…"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Categories"
+msgstr ""
+
+#. %s: The template server's host name.
+#: build/index.js:1
+#: build/template-library.js:1
+#, js-format
+msgid "Templates load from %s."
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Disconnect"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Remove from favorites"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Add to favorites"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Import"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Get Access"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "No Templates Found!!"
+msgstr ""
+
+#: build/index.js:1
+#: build/template-library.js:1
+msgid "Could not save your choice. Please try again."
+msgstr ""
+
+#: build/index.js:1
+msgid "Dashed"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom In Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Up"
+msgstr ""
+
+#: build/index.js:1
+msgid "Dotted"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Down"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Zoom Out Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Double"
+msgstr ""
+
+#: build/index.js:1
+msgid "Groove"
+msgstr ""
+
+#: build/index.js:1
+msgid "Inset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Outset"
+msgstr ""
+
+#: build/index.js:1
+msgid "Ridge"
+msgstr ""
+
+#: build/index.js:1
+msgid "All Sides"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top"
+msgstr ""
+
+#: build/index.js:1
+msgid "Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Right Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Right Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Top Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Bottom"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Right Bottom Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Rose Pink"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hover"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sky Blue"
+msgstr ""
+
+#: build/index.js:1
+msgid "Sunset Orange"
+msgstr ""
+
+#: build/index.js:1
+msgid "Emerald Green"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lavender Red"
+msgstr ""
+
+#: build/index.js:1
+msgid "Violet Purple"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hidden"
+msgstr ""
+
+#: build/index.js:1
+msgid "Visible"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Up Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Up Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Down Left"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Down Right"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Left"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: index.php
+#: includes/admin/SubMenu.php:35
+msgid "Carousel Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://bplugins.com/products/b-carousel-block/"
+msgstr ""
+
+#. Description of the plugin
+#: index.php
+msgid "Create stunning responsive carousels effortlessly."
+msgstr ""
+
+#. Author of the plugin
+#: index.php
+msgid "bPlugins"
+msgstr ""
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://bplugins.com"
+msgstr ""
+
+#: includes/admin/SubMenu.php:34
+msgid "Carousel Block - bPlugins"
+msgstr ""
+
+#: includes/Options.php:122
+#: includes/Options.php:164
+msgid "Permission denied."
+msgstr ""
+
+#: includes/Options.php:132
+msgid "All plugin data will be deleted when uninstalled."
+msgstr ""
+
+#: includes/Options.php:133
+msgid "Plugin data will be preserved when uninstalled."
+msgstr ""
+
+#: includes/Options.php:174
+msgid "Google Fonts are on. Fonts chosen in the carousels now load from Google."
+msgstr ""
+
+#: includes/Options.php:175
+msgid "Google Fonts are off. Nothing is loaded from Google."
+msgstr ""
+
+#: includes/Patterns.php:82
+msgid "Carousel- Default"
+msgstr ""
+
+#: includes/Patterns.php:83
+msgid "Carousel Default skin"
+msgstr ""
+
+#: includes/Patterns.php:86
+msgid "Carousel- Caption"
+msgstr ""
+
+#: includes/Patterns.php:87
+msgid "Carousel with Caption"
+msgstr ""
+
+#: includes/Patterns.php:90
+msgid "Carousel- Center Caption"
+msgstr ""
+
+#: includes/Patterns.php:91
+msgid "Carousel with center caption"
+msgstr ""
+
+#: includes/Patterns.php:94
+msgid "Carousel- Fade"
+msgstr ""
+
+#: includes/Patterns.php:95
+msgid "Carousel Fade effect"
+msgstr ""
+
+#: includes/Patterns.php:98
+msgid "Carousel- Creative"
+msgstr ""
+
+#: includes/Patterns.php:99
+msgid "Carousel Creative effect"
+msgstr ""
+
+#: includes/Templates/Templates.php:61
+#: includes/Templates/Templates.php:135
+#: includes/Templates/Templates.php:191
+#: includes/Templates/Templates.php:204
+#: includes/Templates/Templates.php:242
+#: includes/Templates/Templates.php:334
+#: includes/Templates/Templates.php:385
+msgid "Invalid Request"
+msgstr ""
+
+#: includes/Templates/Templates.php:65
+#: includes/Templates/Templates.php:139
+#: includes/Templates/Templates.php:195
+#: includes/Templates/Templates.php:246
+#: includes/Templates/Templates.php:338
+#: includes/Templates/Templates.php:389
+msgid "Insufficient Permissions"
+msgstr ""
+
+#: includes/Templates/Templates.php:88
+#: includes/Templates/Templates.php:163
+msgid "Could not load the templates."
+msgstr ""
+
+#: includes/Templates/Templates.php:215
+msgid "This template cannot be imported here."
+msgstr ""
+
+#: includes/Templates/Templates.php:271
+msgid "Failed to fetch templates"
+msgstr ""
+
+#: includes/Templates/Templates.php:420
+msgid "The Template Library is not connected."
+msgstr ""
+
+#: index.php:49
+msgid "Carousel Block Pro is active, so the free Carousel Block plugin is paused. Pro includes everything it does, so you can deactivate the free plugin."
+msgstr ""
+
+#: index.php:144
+msgid "Help & Demos"
+msgstr ""
+
+#: build/block.json
+msgctxt "block title"
+msgid "Carousel"
+msgstr ""
+
+#: build/block.json
+msgctxt "block description"
+msgid " Create stunning responsive carousels effortlessly."
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "image slider"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "logo carousel"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "client logo slider"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "content carousel"
+msgstr ""

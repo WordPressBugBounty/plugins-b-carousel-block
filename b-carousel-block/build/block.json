@@ -4,12 +4,13 @@
   "name": "bicb/carousel",
   "title": "Carousel",
   "description": " Create stunning responsive carousels effortlessly.",
-  "version": "1.2.3",
+  "version": "1.3.0",
   "category": "widgets",
   "keywords": [
     "image slider",
     "logo carousel",
-    "client logo slider"
+    "client logo slider",
+    "content carousel"
   ],
   "textdomain": "b-carousel-block",
   "attributes": {
@@ -21,65 +22,13 @@
       "type": "string",
       "default": ""
     },
+    "source": {
+      "type": "string",
+      "default": ""
+    },
     "carousels": {
       "type": "array",
-      "default": [
-        {
-          "image": {
-            "id": null,
-            "url": "https://placehold.co/809x500/f96c96/fff/svg",
-            "alt": "LightCrimson",
-            "title": ""
-          },
-          "action": "none",
-          "link": "",
-          "caption": "LightCrimson"
-        },
-        {
-          "image": {
-            "id": null,
-            "url": "https://placehold.co/809x500/20b759/fff/svg",
-            "alt": "Green (Crayola)",
-            "title": ""
-          },
-          "action": "none",
-          "link": "",
-          "caption": "Green (Crayola)"
-        },
-        {
-          "image": {
-            "id": null,
-            "url": "https://placehold.co/809x500/0c8af0/fff/svg",
-            "alt": "Azure",
-            "title": ""
-          },
-          "action": "none",
-          "link": "",
-          "caption": "Azure"
-        },
-        {
-          "image": {
-            "id": null,
-            "url": "https://placehold.co/809x500/f29830/fff/svg",
-            "alt": "Deep Saffron",
-            "title": ""
-          },
-          "action": "none",
-          "link": "",
-          "caption": "Deep Saffron"
-        },
-        {
-          "image": {
-            "id": null,
-            "url": "https://placehold.co/809x500/9791fb/fff/svg",
-            "alt": "Maximum Blue Purple",
-            "title": ""
-          },
-          "action": "none",
-          "link": "",
-          "caption": "Maximum Blue Purple"
-        }
-      ]
+      "default": []
     },
     "width": {
       "type": "object",
@@ -146,16 +95,56 @@
         "mousewheel": {
           "enabled": false
         },
+        "keyboard": {
+          "enabled": false,
+          "onlyInViewport": true
+        },
         "pagination": {
           "inTablet": true,
           "inMobile": true,
           "clickable": true,
           "dynamicBullets": false,
-          "border": {}
+          "border": {},
+          "type": "bullets",
+          "position": "bottom-inside",
+          "align": "center",
+          "customPosition": {
+            "top": "",
+            "right": "",
+            "bottom": "",
+            "left": ""
+          },
+          "size": "12px",
+          "colors": {
+            "color": "#146ef540",
+            "activeColor": "#146ef5"
+          },
+          "autoplayProgress": false
         },
         "navigation": {
           "inTablet": true,
-          "inMobile": true
+          "inMobile": true,
+          "style": "plain",
+          "position": "sides-inside",
+          "inside": false,
+          "customPosition": {
+            "top": "",
+            "right": "",
+            "bottom": "",
+            "left": ""
+          },
+          "size": "40px",
+          "iconSize": "25px",
+          "colors": {
+            "color": "#fff",
+            "bg": "#0000",
+            "border": "#0000"
+          },
+          "hoverColors": {
+            "color": "#fff",
+            "bg": "#0000",
+            "border": "#0000"
+          }
         }
       }
     },
@@ -172,9 +161,21 @@
         "horizontal": "10px"
       }
     },
+    "border": {
+      "type": "object",
+      "default": {}
+    },
+    "radius": {
+      "type": "object",
+      "default": {}
+    },
     "isPage": {
       "type": "boolean",
       "default": true
+    },
+    "imageAnimation": {
+      "type": "object",
+      "default": {}
     },
     "pageSize": {
       "type": "string",
@@ -230,6 +231,19 @@
           "bottom": "5px",
           "left": "8px"
         }
+      }
+    },
+    "isWaitForOut": {
+      "type": "boolean",
+      "default": false
+    },
+    "overlay": {
+      "type": "object",
+      "default": {
+        "content": "",
+        "position": "above",
+        "pointerEvents": "content",
+        "align": "start"
       }
     }
   },

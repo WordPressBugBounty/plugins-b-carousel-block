@@ -38,12 +38,17 @@ class Patterns{
 
 		// Register Pattern
 		if ( !empty( $patterns ) ) {
+			$labels = $this->getPatternLabels();
+			$images_url = $this->imagesUrl();
+
 			foreach ( $patterns as $pattern ) {
 				if ( function_exists( 'register_block_pattern' ) ) {
+					$label = $labels[ $pattern['name'] ] ?? [];
+
 					register_block_pattern( $pattern['name'], [
-						'title'			=> $pattern['title'],
-						'content'		=> $pattern['content'],
-						'description'	=> $pattern['description'],
+						'title'			=> $label['title'] ?? $pattern['title'],
+						'content'		=> str_replace( '{bicbImagesUrl}', $images_url, $pattern['content'] ),
+						'description'	=> $label['description'] ?? $pattern['description'],
 						'categories'	=> [ 'bicbPattern' ],
 						'keywords'		=> $pattern['keywords'],
 						'blockTypes'	=> $pattern['blockTypes'],
@@ -52,6 +57,48 @@ class Patterns{
 				}
 			}
 		}
+	}
+
+	/**
+	 * URL of the images bundled in includes/images, for the {bicbImagesUrl} placeholder in patterns.json.
+	 *
+	 * The patterns use these local copies, so inserting one loads nothing from another server.
+	 * The URL goes into a block comment's JSON, so it is escaped the way core serializes block attributes.
+	 *
+	 * @return string
+	 */
+	private function imagesUrl() {
+		return substr( serialize_block_attributes( esc_url_raw( plugin_dir_url( __FILE__ ) . 'images/' ) ), 1, -1 );
+	}
+
+	/**
+	 * Translatable titles and descriptions for the patterns in patterns.json, keyed by pattern name.
+	 *
+	 * @return array
+	 */
+	private function getPatternLabels() {
+		return [
+			'bicb-patterns/default'			=> [
+				'title'			=> __( 'Carousel- Default', 'b-carousel-block' ),
+				'description'	=> __( 'Carousel Default skin', 'b-carousel-block' )
+			],
+			'bicb-patterns/caption'			=> [
+				'title'			=> __( 'Carousel- Caption', 'b-carousel-block' ),
+				'description'	=> __( 'Carousel with Caption', 'b-carousel-block' )
+			],
+			'bicb-patterns/center-caption'	=> [
+				'title'			=> __( 'Carousel- Center Caption', 'b-carousel-block' ),
+				'description'	=> __( 'Carousel with center caption', 'b-carousel-block' )
+			],
+			'bicb-patterns/fade'			=> [
+				'title'			=> __( 'Carousel- Fade', 'b-carousel-block' ),
+				'description'	=> __( 'Carousel Fade effect', 'b-carousel-block' )
+			],
+			'bicb-patterns/creative'		=> [
+				'title'			=> __( 'Carousel- Creative', 'b-carousel-block' ),
+				'description'	=> __( 'Carousel Creative effect', 'b-carousel-block' )
+			]
+		];
 	}
 }
 new Patterns();
